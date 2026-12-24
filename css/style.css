@@ -143,6 +143,10 @@ section#bookmarkReminder p {
     text-indent: 2em;
 }
 
+#story span {
+    font-style: italic;
+}
+
 #info {
     display: grid;
     grid-template-columns: 1fr 1fr;
