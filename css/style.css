@@ -497,6 +497,15 @@ section {
     font-weight: 700;
 }
 
+#rsvp p.rsvp-update-note {
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.rsvp-update-note span {
+    text-decoration: underline;
+}
+
 #rsvp a.rsvp-button {
     display: inline-block;
     margin: 20px 0 40px;
